@@ -1,10 +1,11 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "agent-patterns"
 version = "0.1.0"
-description = "Agent模式实现集合"
-authors = [
-    { name = "Developer", email = "developer@example.com" },
-]
+description = "Agent Patterns Collection"
 dependencies = [
     "python-dotenv==1.2.2",
     "openai==1.37.0",
@@ -18,14 +19,13 @@ dependencies = [
     "requests==2.33.1",
     "beautifulsoup4==4.12.2",
 ]
-optional-dependencies = {
-    "dev" = [
-        "pytest==7.4.0",
-        "black==23.11.0",
-        "flake8==6.1.0",
-    ],
-}
 
-[build-system]
-requires = ["setuptools>=61.0"]
-build-backend = "setuptools.build_meta"
+[project.optional-dependencies]
+dev = [
+    "pytest==7.4.0",
+    "black==23.11.0",
+    "flake8==6.1.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["react*", "plan_and_execute*", "reflection*", "multi_agent*", "rewoo*"]
