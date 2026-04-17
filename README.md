@@ -170,11 +170,8 @@ pip install -r requirements.txt
 ### 1. ReAct模式示例
 
 ```bash
-# 激活虚拟环境
-source venv/bin/activate
-
 # 运行ReAct模式示例
-python react/main.py
+uv run python react/main.py
 ```
 
 **示例任务**：
@@ -185,11 +182,8 @@ python react/main.py
 ### 2. Plan-and-Execute模式示例
 
 ```bash
-# 激活虚拟环境
-source venv/bin/activate
-
 # 运行Plan-and-Execute模式示例
-python plan-and-execute/main.py
+uv run python plan-and-execute/main.py
 ```
 
 **示例任务**：
@@ -200,11 +194,8 @@ python plan-and-execute/main.py
 ### 3. Reflection模式示例
 
 ```bash
-# 激活虚拟环境
-source venv/bin/activate
-
 # 运行Reflection模式示例
-python reflection/main.py
+uv run python reflection/main.py
 ```
 
 **示例任务**：
@@ -215,11 +206,8 @@ python reflection/main.py
 ### 4. Multi-Agent模式示例
 
 ```bash
-# 激活虚拟环境
-source venv/bin/activate
-
 # 运行Multi-Agent模式示例
-python multi-agent/main.py
+uv run python multi-agent/main.py
 ```
 
 **示例任务**：
