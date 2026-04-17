@@ -1,0 +1,31 @@
+[project]
+name = "agent-patterns"
+version = "0.1.0"
+description = "Agent模式实现集合"
+authors = [
+    { name = "Developer", email = "developer@example.com" },
+]
+dependencies = [
+    "python-dotenv==1.2.2",
+    "openai==1.37.0",
+    "langchain==0.1.20",
+    "langchain-openai==0.1.7",
+    "langchain-community==0.0.38",
+    "autogen==0.11.5",
+    "duckduckgo-search==5.3.0",
+    "pandas==2.2.0",
+    "numpy==1.26.0",
+    "requests==2.33.1",
+    "beautifulsoup4==4.12.2",
+]
+optional-dependencies = {
+    "dev" = [
+        "pytest==7.4.0",
+        "black==23.11.0",
+        "flake8==6.1.0",
+    ],
+}
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
